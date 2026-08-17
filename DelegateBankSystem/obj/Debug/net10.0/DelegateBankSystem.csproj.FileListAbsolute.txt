@@ -1,0 +1,14 @@
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\bin\Debug\net10.0\DelegateBankSystem.exe
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\bin\Debug\net10.0\DelegateBankSystem.deps.json
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\bin\Debug\net10.0\DelegateBankSystem.runtimeconfig.json
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\bin\Debug\net10.0\DelegateBankSystem.dll
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\bin\Debug\net10.0\DelegateBankSystem.pdb
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.AssemblyInfoInputs.cache
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.AssemblyInfo.cs
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.csproj.CoreCompileInputs.cache
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.dll
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\refint\DelegateBankSystem.dll
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.pdb
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\DelegateBankSystem.genruntimeconfig.cache
+C:\Dev\CSharp\DelegateBankSystem\DelegateBankSystem\obj\Debug\net10.0\ref\DelegateBankSystem.dll
